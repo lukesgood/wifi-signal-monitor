@@ -1,6 +1,8 @@
-# WiFi Signal Monitor
+# WiFi Signal Monitor for Windows
 
 A real-time WiFi signal strength monitoring tool for Windows with a beautiful graphical interface.
+
+> 🪟 **Windows Only** - Designed specifically for Windows 10/11 using PowerShell and native Windows WiFi APIs.
 
 ![WiFi Signal Monitor](screenshot.png)
 
