@@ -1,0 +1,14 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1~
+
+# Build outputs
+*.exe
+*.zip
+
+# IDE
+.vscode/
+.idea/
